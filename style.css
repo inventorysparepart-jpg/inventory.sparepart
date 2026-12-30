@@ -920,3 +920,11 @@ body::after {
     max-height: 120px;
   }
 }
+
+.welcome-marquee .marquee-group span {
+  font-family: 'Orbitron', sans-serif !important;
+  font-size: 7px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1px !important;
+  line-height: 30px !important;
+}

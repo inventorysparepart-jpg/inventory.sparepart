@@ -281,7 +281,7 @@ body::after {
   display: flex;
   width: max-content;
   flex: 0 0 auto;
-  animation: shpMarquee 55s linear infinite;
+  animation: shpMarquee 65s linear infinite;
   will-change: transform;
 }
 

@@ -281,35 +281,33 @@ body::after {
   display: flex;
   width: max-content;
   flex: 0 0 auto;
-  animation: shpMarquee 42s linear infinite;
+  animation: shpMarquee 25s linear infinite;
   will-change: transform;
 }
 
-.marquee-content {
-  flex: 0 0 auto;
+.marquee-group {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
-  width: max-content;
-  padding-right: 54px;
 }
 
-.marquee-content span {
+.marquee-group span {
   flex: 0 0 auto;
+  padding-right: 54px;
   color: #d9c18a;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.45px;
 }
 
-.marquee-content b {
+.marquee-group b {
   color: #28d9f5;
   padding: 0 8px;
-  font-weight: 800;
 }
 
 @keyframes shpMarquee {
   from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
+  to { transform: translateX(-50%); }
 }
 
 .welcome-marquee:hover .marquee-track {

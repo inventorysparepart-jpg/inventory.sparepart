@@ -258,18 +258,63 @@ body::after {
 }
 
 
-/* ===== SHP Premium Corporate Dashboard — compact visual refinement ===== */
+/* ===== SHP INFINITE SEAMLESS MARQUEE ===== */
 .welcome-marquee {
-  width: 100%; height: 30px; display: flex; align-items: center; overflow: hidden;
-  white-space: nowrap; margin: 8px 0 2px;
-  background: linear-gradient(90deg, rgba(40,217,245,.035), rgba(232,185,93,.035), rgba(40,217,245,.035));
-  border-top: 1px solid rgba(40,217,245,.10); border-bottom: 1px solid rgba(40,217,245,.10);
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 8px 0 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(40,217,245,.035),
+    rgba(232,185,93,.035),
+    rgba(40,217,245,.035)
+  );
+  border-top: 1px solid rgba(40,217,245,.10);
+  border-bottom: 1px solid rgba(40,217,245,.10);
 }
-.marquee-track { display: flex; width: max-content; flex: 0 0 auto; animation: shpMarquee 42s linear infinite; will-change: transform; }
-.marquee-track span { flex: 0 0 auto; padding-right: 54px; color: #d9c18a; font-size: 9px; font-weight: 700; letter-spacing: 1.45px; }
-.marquee-track b { color: #28d9f5; padding: 0 8px; font-weight: 800; }
-@keyframes shpMarquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.welcome-marquee:hover .marquee-track { animation-play-state: paused; }
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  flex: 0 0 auto;
+  animation: shpMarquee 42s linear infinite;
+  will-change: transform;
+}
+
+.marquee-content {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  padding-right: 54px;
+}
+
+.marquee-content span {
+  flex: 0 0 auto;
+  color: #d9c18a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.45px;
+}
+
+.marquee-content b {
+  color: #28d9f5;
+  padding: 0 8px;
+  font-weight: 800;
+}
+
+@keyframes shpMarquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.welcome-marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
 
 /* Compact hero: retain the SHP emblem while bringing Application Hub upward. */
 .hero { padding: 25px 10px 16px; gap: 26px; }

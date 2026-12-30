@@ -281,7 +281,7 @@ body::after {
   display: flex;
   width: max-content;
   flex: 0 0 auto;
-  animation: shpMarquee 25s linear infinite;
+  animation: shpMarquee 55s linear infinite;
   will-change: transform;
 }
 
@@ -293,11 +293,12 @@ body::after {
 
 .marquee-group span {
   flex: 0 0 auto;
-  padding-right: 54px;
+  padding-right: 35px;
   color: #d9c18a;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.45px;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  line-height: 30px;
 }
 
 .marquee-group b {

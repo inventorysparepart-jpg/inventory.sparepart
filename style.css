@@ -293,11 +293,11 @@ body::after {
 
 .marquee-group span {
   flex: 0 0 auto;
-  padding-right: 35px;
+  padding-right: 30px;
   color: #d9c18a;
-  font-size: 8px;
+  font-size: 7px;
   font-weight: 600;
-  letter-spacing: 1.2px;
+  letter-spacing: 1px;
   line-height: 30px;
 }
 

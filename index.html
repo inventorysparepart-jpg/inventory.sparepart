@@ -28,15 +28,40 @@
 
   <div class="welcome-marquee">
   <div class="marquee-track">
-    <div class="marquee-content">
-      SHP DIGITAL WORKSPACE <b>•</b>
-      SMART INVENTORY MANAGEMENT <b>•</b>
-      ENGINEERING EXCELLENCE <b>✦</b>
+    <div class="marquee-group">
+      <div class="marquee-content">
+        SHP DIGITAL WORKSPACE <b>•</b>
+        SMART INVENTORY MANAGEMENT <b>•</b>
+        ENGINEERING EXCELLENCE <b>✦</b>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        SHP DIGITAL WORKSPACE <b>•</b>
+        SMART INVENTORY MANAGEMENT <b>•</b>
+        ENGINEERING EXCELLENCE <b>✦</b>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        SHP DIGITAL WORKSPACE <b>•</b>
+        SMART INVENTORY MANAGEMENT <b>•</b>
+        ENGINEERING EXCELLENCE <b>✦</b>
+      </div>
     </div>
-    <div class="marquee-content" aria-hidden="true">
-      SHP DIGITAL WORKSPACE <b>•</b>
-      SMART INVENTORY MANAGEMENT <b>•</b>
-      ENGINEERING EXCELLENCE <b>✦</b>
+
+    <div class="marquee-group" aria-hidden="true">
+      <div class="marquee-content">
+        SHP DIGITAL WORKSPACE <b>•</b>
+        SMART INVENTORY MANAGEMENT <b>•</b>
+        ENGINEERING EXCELLENCE <b>✦</b>
+      </div>
+      <div class="marquee-content">
+        SHP DIGITAL WORKSPACE <b>•</b>
+        SMART INVENTORY MANAGEMENT <b>•</b>
+        ENGINEERING EXCELLENCE <b>✦</b>
+      </div>
+      <div class="marquee-content">
+        SHP DIGITAL WORKSPACE <b>•</b>
+        SMART INVENTORY MANAGEMENT <b>•</b>
+        ENGINEERING EXCELLENCE <b>✦</b>
+      </div>
     </div>
   </div>
 </div>
@@ -202,36 +227,6 @@
         searchInput.blur();
       }
     });
-  </script>
-<script>
-function initSHPMarquee() {
-  const track = document.querySelector('.marquee-track');
-  const original = track.querySelector('.marquee-content');
-
-  if (!track || !original) return;
-
-  track.innerHTML = '';
-
-  const group = document.createElement('div');
-  group.className = 'marquee-group';
-  group.appendChild(original.cloneNode(true));
-
-  track.appendChild(group);
-
-  while (group.scrollWidth < window.innerWidth * 2) {
-    group.appendChild(original.cloneNode(true));
-  }
-
-  const secondGroup = group.cloneNode(true);
-  track.appendChild(secondGroup);
-
-  track.style.animation = 'none';
-  track.offsetHeight;
-  track.style.animation = '';
-}
-
-window.addEventListener('load', initSHPMarquee);
-window.addEventListener('resize', initSHPMarquee);
 </script>
 </body>
 </html>

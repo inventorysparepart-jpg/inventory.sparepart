@@ -295,12 +295,13 @@ body::after {
   flex: 0 0 auto;
   padding-right: 25px;
   color: #d9c18a;
-  font-family: 'Inter', sans-serif;
-  font-size: 7px;
-  font-weight: 500;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 6px;
+  font-weight: 600;
   letter-spacing: 1.1px;
   line-height: 30px;
 }
+
 .marquee-group b {
   color: #28d9f5;
   padding: 0 8px;
@@ -919,12 +920,4 @@ body::after {
   .hero-mark img {
     max-height: 120px;
   }
-}
-
-.welcome-marquee .marquee-group span {
-  font-family: 'Orbitron', sans-serif !important;
-  font-size: 7px !important;
-  font-weight: 500 !important;
-  letter-spacing: 1px !important;
-  line-height: 30px !important;
 }

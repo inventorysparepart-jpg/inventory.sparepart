@@ -26,13 +26,12 @@
       </div>
     </header>
 
-   <div class="welcome-marquee" aria-label="SHP digital workspace welcome message">
+  <div class="welcome-marquee">
   <div class="marquee-track">
     <div class="marquee-content">
-      <span>SHP DIGITAL WORKSPACE <b>•</b> SMART INVENTORY MANAGEMENT <b>•</b> ENGINEERING EXCELLENCE <b>✦</b></span>
-    </div>
-    <div class="marquee-content" aria-hidden="true">
-      <span>SHP DIGITAL WORKSPACE <b>•</b> SMART INVENTORY MANAGEMENT <b>•</b> ENGINEERING EXCELLENCE <b>✦</b></span>
+      SHP DIGITAL WORKSPACE <b>•</b>
+      SMART INVENTORY MANAGEMENT <b>•</b>
+      ENGINEERING EXCELLENCE <b>✦</b>
     </div>
   </div>
 </div>
@@ -199,5 +198,35 @@
       }
     });
   </script>
+<script>
+function initSHPMarquee() {
+  const track = document.querySelector('.marquee-track');
+  const original = track.querySelector('.marquee-content');
+
+  if (!track || !original) return;
+
+  track.innerHTML = '';
+
+  const group = document.createElement('div');
+  group.className = 'marquee-group';
+  group.appendChild(original.cloneNode(true));
+
+  track.appendChild(group);
+
+  while (group.scrollWidth < window.innerWidth * 2) {
+    group.appendChild(original.cloneNode(true));
+  }
+
+  const secondGroup = group.cloneNode(true);
+  track.appendChild(secondGroup);
+
+  track.style.animation = 'none';
+  track.offsetHeight;
+  track.style.animation = '';
+}
+
+window.addEventListener('load', initSHPMarquee);
+window.addEventListener('resize', initSHPMarquee);
+</script>
 </body>
 </html>

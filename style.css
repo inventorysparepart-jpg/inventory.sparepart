@@ -367,3 +367,8 @@ body::after {
   .app-card { min-height: 194px; padding: 12px; }
   .app-icon { width: 50px; height: 50px; flex-basis: 50px; font-size: 25px; }
 }
+.welcome-marquee { width:100%; overflow:hidden; white-space:nowrap; background:rgba(40,217,245,.06); border-top:1px solid rgba(40,217,245,.18); border-bottom:1px solid rgba(40,217,245,.18); padding:12px 0; margin:12px 0; }
+.marquee-track { display:flex; width:max-content; animation:welcomeScroll 32s linear infinite; }
+.marquee-track span { flex-shrink:0; padding-right:60px; color:#e8b95d; font-size:12px; font-weight:700; letter-spacing:2px; }
+@keyframes welcomeScroll { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+.welcome-marquee:hover .marquee-track { animation-play-state:paused; }
